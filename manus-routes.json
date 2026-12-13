@@ -1,0 +1,104 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "المتفوق | شروحات ومواد هندسة الميكانيك"
+    },
+    {
+      "path": "/subscription.html",
+      "title": "معلومات الاشتراك | منصة المتفوق"
+    },
+    {
+      "path": "/about.html",
+      "title": "من نحن | منصة المتفوق لهندسة الميكانيك"
+    },
+    {
+      "path": "/contact.html",
+      "title": "تواصل معنا وشارك تجربتك | منصة المتفوق"
+    },
+    {
+      "path": "/privacy.html",
+      "title": "بيان الخصوصية | منصة المتفوق"
+    },
+    {
+      "path": "/branches.html",
+      "title": "دليل سبعة تخصصات هندسية | منصة المتفوق"
+    },
+    {
+      "path": "/subjects/math-1.html",
+      "title": "رياضيات 1 | تفاصيل المادة — منصة المتفوق"
+    },
+    {
+      "path": "/subjects/math-2.html",
+      "title": "رياضيات 2 | تفاصيل المادة — منصة المتفوق"
+    },
+    {
+      "path": "/subjects/math-3.html",
+      "title": "رياضيات 3 | تفاصيل المادة — منصة المتفوق"
+    },
+    {
+      "path": "/subjects/math-4.html",
+      "title": "رياضيات 4 | تفاصيل المادة — منصة المتفوق"
+    },
+    {
+      "path": "/subjects/math-5.html",
+      "title": "رياضيات 5 | تفاصيل المادة — منصة المتفوق"
+    },
+    {
+      "path": "/subjects/design-1.html",
+      "title": "تصميم 1 | تفاصيل المادة — منصة المتفوق"
+    },
+    {
+      "path": "/subjects/design-2.html",
+      "title": "تصميم 2 | تفاصيل المادة — منصة المتفوق"
+    },
+    {
+      "path": "/subjects/descriptive.html",
+      "title": "وصفية | تفاصيل المادة — منصة المتفوق"
+    },
+    {
+      "path": "/subjects/industrial-drawing.html",
+      "title": "رسم صناعي | تفاصيل المادة — منصة المتفوق"
+    },
+    {
+      "path": "/subjects/engineering-drawing.html",
+      "title": "رسم هندسي | تفاصيل المادة — منصة المتفوق"
+    },
+    {
+      "path": "/subjects/metal-forming.html",
+      "title": "تشكيل المعادن | تفاصيل المادة — منصة المتفوق"
+    },
+    {
+      "path": "/subjects/statics.html",
+      "title": "ستاتيك | تفاصيل المادة — منصة المتفوق"
+    },
+    {
+      "path": "/subjects/fluid-mechanics.html",
+      "title": "الموائع | تفاصيل المادة — منصة المتفوق"
+    },
+    {
+      "path": "/subjects/hydraulics.html",
+      "title": "هيدروليك | تفاصيل المادة — منصة المتفوق"
+    },
+    {
+      "path": "/subjects/hvac.html",
+      "title": "تدفئة وتكييف | تفاصيل المادة — منصة المتفوق"
+    },
+    {
+      "path": "/subjects/matlab.html",
+      "title": "ماتلاب | تفاصيل المادة — منصة المتفوق"
+    },
+    {
+      "path": "/subjects/solidworks.html",
+      "title": "SolidWorks | تفاصيل المادة — منصة المتفوق"
+    },
+    {
+      "path": "/subjects/powermill.html",
+      "title": "PowerMill | تفاصيل المادة — منصة المتفوق"
+    },
+    {
+      "path": "/subjects/powerpoint.html",
+      "title": "بوربوينت | تفاصيل المادة — منصة المتفوق"
+    }
+  ]
+}

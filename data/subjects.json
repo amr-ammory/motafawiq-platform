@@ -1,0 +1,256 @@
+[
+  {
+    "id": "math-1",
+    "title": "رياضيات 1",
+    "category": "الرياضيات",
+    "summary": "النهايات والاشتقاق وتطبيقاته، مع شرح مبسط وحلول أسئلة من الامتحانات السابقة.",
+    "keywords": [
+      "math",
+      "calculus",
+      "derivative",
+      "limit",
+      "رياضيات",
+      "1",
+      "Mathematics 1"
+    ]
+  },
+  {
+    "id": "math-2",
+    "title": "رياضيات 2",
+    "category": "الرياضيات",
+    "summary": "التكامل المتعدد والمتسلسلات والمعادلات التفاضلية، مع أمثلة هندسية وتمارين محلولة.",
+    "keywords": [
+      "math",
+      "integral",
+      "multiple",
+      "series",
+      "رياضيات",
+      "2",
+      "Mathematics 2"
+    ]
+  },
+  {
+    "id": "math-3",
+    "title": "رياضيات 3",
+    "category": "الرياضيات",
+    "summary": "شروحات كاملة ومراجعات لمادة رياضيات 3 لطلاب هندسة الميكانيك.",
+    "keywords": [
+      "رياضيات",
+      "math",
+      "تفاضل",
+      "تكامل",
+      "Mathematics 3"
+    ]
+  },
+  {
+    "id": "math-4",
+    "title": "رياضيات 4",
+    "category": "الرياضيات",
+    "summary": "شروحات كاملة ومراجعات لمادة رياضيات 4 لطلاب هندسة الميكانيك.",
+    "keywords": [
+      "رياضيات",
+      "math",
+      "مصفوفات",
+      "algebra",
+      "Mathematics 4"
+    ]
+  },
+  {
+    "id": "math-5",
+    "title": "رياضيات 5",
+    "category": "الرياضيات",
+    "summary": "شروحات كاملة ومراجعات لمادة رياضيات 5 لطلاب هندسة الميكانيك.",
+    "keywords": [
+      "رياضيات",
+      "math",
+      "تكامل",
+      "integral",
+      "Mathematics 5"
+    ]
+  },
+  {
+    "id": "design-1",
+    "title": "تصميم 1",
+    "category": "التصميم والرسم",
+    "summary": "شروحات كاملة ومراجعات لمادة تصميم 1 لطلاب هندسة الميكانيك.",
+    "keywords": [
+      "تصميم",
+      "design",
+      "مكانيك",
+      "Mechanical Design 1"
+    ]
+  },
+  {
+    "id": "design-2",
+    "title": "تصميم 2",
+    "category": "التصميم والرسم",
+    "summary": "شروحات كاملة ومراجعات لمادة تصميم 2 لطلاب هندسة الميكانيك.",
+    "keywords": [
+      "تصميم",
+      "design",
+      "مكانيك",
+      "Mechanical Design 2"
+    ]
+  },
+  {
+    "id": "descriptive",
+    "title": "وصفية",
+    "category": "التصميم والرسم",
+    "summary": "شروحات كاملة ومراجعات لمادة وصفية لطلاب هندسة الميكانيك.",
+    "keywords": [
+      "وصفية",
+      "رسم",
+      "descriptive",
+      "Descriptive Geometry"
+    ]
+  },
+  {
+    "id": "industrial-drawing",
+    "title": "رسم صناعي",
+    "category": "التصميم والرسم",
+    "summary": "شروحات كاملة ومراجعات لمادة الرسم الصناعي لطلاب هندسة الميكانيك.",
+    "keywords": [
+      "رسم",
+      "صناعي",
+      "drawing",
+      "industrial",
+      "Industrial Drawing"
+    ]
+  },
+  {
+    "id": "engineering-drawing",
+    "title": "رسم هندسي",
+    "category": "التصميم والرسم",
+    "summary": "شروحات كاملة ومراجعات لمادة الرسم الهندسي لطلاب هندسة الميكانيك.",
+    "keywords": [
+      "رسم",
+      "هندسي",
+      "geometric",
+      "drawing",
+      "Engineering Drawing"
+    ]
+  },
+  {
+    "id": "metal-forming",
+    "title": "تشكيل المعادن",
+    "category": "الميكانيك والطاقة",
+    "summary": "شروحات كاملة ومراجعات لمادة تشكيل المعادن لطلاب هندسة الميكانيك.",
+    "keywords": [
+      "تشكيل",
+      "معادن",
+      "metal",
+      "forming",
+      "Metal Forming"
+    ]
+  },
+  {
+    "id": "statics",
+    "title": "ستاتيك",
+    "category": "الميكانيك والطاقة",
+    "summary": "شروحات كاملة ومراجعات لمادة الستاتيك لطلاب هندسة الميكانيك.",
+    "keywords": [
+      "ستاتيك",
+      "statics",
+      "قوى",
+      "توازن",
+      "Statics"
+    ]
+  },
+  {
+    "id": "fluid-mechanics",
+    "title": "الموائع",
+    "category": "الميكانيك والطاقة",
+    "summary": "شروحات كاملة ومراجعات لمادة ميكانيكا الموائع لطلاب هندسة الميكانيك.",
+    "keywords": [
+      "موائع",
+      "fluid",
+      "mechanics",
+      "سوائل",
+      "Fluid Mechanics"
+    ]
+  },
+  {
+    "id": "hydraulics",
+    "title": "هيدروليك",
+    "category": "الميكانيك والطاقة",
+    "summary": "الموائع المضغوطة وقانون باسكال، المكابس والمضخات، وتصميم الدوائر الهيدروليكية مع أمثلة محلولة خطوة بخطوة.",
+    "keywords": [
+      "hydraulic",
+      "fluid",
+      "pump",
+      "piston",
+      "هيدروليك",
+      "Hydraulics"
+    ]
+  },
+  {
+    "id": "hvac",
+    "title": "تدفئة وتكييف",
+    "category": "الميكانيك والطاقة",
+    "summary": "أساسيات التدفئة والتبريد والتكييف، حساب الأحمال الحرارية ومخطط الهواء الرطب بشرح مبسط.",
+    "keywords": [
+      "hvac",
+      "heating",
+      "air",
+      "conditioning",
+      "refrigeration",
+      "تدفئة",
+      "تكييف",
+      "HVAC"
+    ]
+  },
+  {
+    "id": "matlab",
+    "title": "ماتلاب",
+    "category": "البرامج الهندسية",
+    "summary": "شروحات كاملة ومراجعات لمادة ماتلاب لطلاب هندسة الميكانيك.",
+    "keywords": [
+      "ماتلاب",
+      "matlab",
+      "برمجة",
+      "programming",
+      "MATLAB"
+    ]
+  },
+  {
+    "id": "solidworks",
+    "title": "SolidWorks",
+    "category": "البرامج الهندسية",
+    "summary": "شروحات كاملة ومراجعات لبرنامج SolidWorks لطلاب هندسة الميكانيك.",
+    "keywords": [
+      "solidworks",
+      "سوليدوركس",
+      "تصميم",
+      "ثلاثي",
+      "ابعاد",
+      "3d",
+      "SolidWorks"
+    ]
+  },
+  {
+    "id": "powermill",
+    "title": "PowerMill",
+    "category": "البرامج الهندسية",
+    "summary": "شروحات كاملة ومراجعات لبرنامج PowerMill لطلاب هندسة الميكانيك.",
+    "keywords": [
+      "powermill",
+      "cnc",
+      "تصنيع",
+      "مسارات",
+      "PowerMill"
+    ]
+  },
+  {
+    "id": "powerpoint",
+    "title": "بوربوينت",
+    "category": "البرامج الهندسية",
+    "summary": "شروحات كاملة ومراجعات لمادة بوربوينت لطلاب هندسة الميكانيك.",
+    "keywords": [
+      "بوربوينت",
+      "powerpoint",
+      "عروض",
+      "تقديمية",
+      "PowerPoint"
+    ]
+  }
+]
